@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 780f6f1239138f146aa0e835205056d7, type: 3}
+  m_Name: Nivel1_DiaEnElParque
+  m_EditorClassIdentifier: Assembly-CSharp::EcoSorter3D.LevelConfig
+  levelName: "D\xEDa en el parque"
+  pointsToComplete: 100
+  initialSpeed: 1.2
+  speedIncreasePerSecond: 0.012
+  maxSpeed: 1.7
+  spawnInterval: 2.6
+  minSpawnInterval: 1.6
+  bombChance: 0
+  fastItemChance: 0
+  fastSpeedMultiplier: 2.2
+  fastItemPoints: 30
+  fastItemsPenalizeOnMiss: 0
+  npcThrowsTrash: 1
+  npcThrowIntervalMin: 10
+  npcThrowIntervalMax: 15
+  sunColor: {r: 1, g: 0.96, b: 0.86, a: 1}
+  sunIntensity: 1
+  sunRotation: {x: 50, y: -30, z: 0}
+  ambientSky: {r: 0.45, g: 0.53, b: 0.66, a: 1}
+  ambientEquator: {r: 0.38, g: 0.43, b: 0.38, a: 1}
+  ambientGround: {r: 0.22, g: 0.2, b: 0.17, a: 1}
+  fogColor: {r: 0.72, g: 0.84, b: 0.92, a: 1}
+  lampsOn: 0
+  normalItems:
+  - {fileID: 11400000, guid: c5790fa1c801405468a74202d65aca23, type: 2}
+  - {fileID: 11400000, guid: fc32c4300c2817949877f7bf6dfbb151, type: 2}
+  - {fileID: 11400000, guid: de7cfbe6428d3df419d0e0f6015e106c, type: 2}
+  - {fileID: 11400000, guid: fa373f610062c824a8c316cfa48fd7d3, type: 2}
+  - {fileID: 11400000, guid: 3abb803262144e146ba8bc01c244447f, type: 2}
+  - {fileID: 11400000, guid: 7f2820fae16856446b6643eddffea875, type: 2}
+  - {fileID: 11400000, guid: 833d915d99a849a4fae78d0692f60230, type: 2}
+  - {fileID: 11400000, guid: 2ba7f4a41976d0940bf13cee0627e367, type: 2}
+  bombItems: []
+  fastItems: []

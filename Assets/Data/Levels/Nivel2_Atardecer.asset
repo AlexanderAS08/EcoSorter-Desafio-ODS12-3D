@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 780f6f1239138f146aa0e835205056d7, type: 3}
+  m_Name: Nivel2_Atardecer
+  m_EditorClassIdentifier: Assembly-CSharp::EcoSorter3D.LevelConfig
+  levelName: "Atardecer: \xA1modo dif\xEDcil!"
+  pointsToComplete: 200
+  initialSpeed: 1.6
+  speedIncreasePerSecond: 0.02
+  maxSpeed: 2.4
+  spawnInterval: 2
+  minSpawnInterval: 1.2
+  bombChance: 0.15
+  fastItemChance: 0.12
+  fastSpeedMultiplier: 2.2
+  fastItemPoints: 30
+  fastItemsPenalizeOnMiss: 0
+  npcThrowsTrash: 1
+  npcThrowIntervalMin: 6
+  npcThrowIntervalMax: 10
+  sunColor: {r: 1, g: 0.62, b: 0.38, a: 1}
+  sunIntensity: 0.8
+  sunRotation: {x: 16, y: -55, z: 0}
+  ambientSky: {r: 0.45, g: 0.38, b: 0.55, a: 1}
+  ambientEquator: {r: 0.58, g: 0.44, b: 0.4, a: 1}
+  ambientGround: {r: 0.2, g: 0.16, b: 0.14, a: 1}
+  fogColor: {r: 0.85, g: 0.58, b: 0.48, a: 1}
+  lampsOn: 1
+  normalItems:
+  - {fileID: 11400000, guid: c5790fa1c801405468a74202d65aca23, type: 2}
+  - {fileID: 11400000, guid: fc32c4300c2817949877f7bf6dfbb151, type: 2}
+  - {fileID: 11400000, guid: 7032860442ac40d4e867480ab5612b67, type: 2}
+  - {fileID: 11400000, guid: 231e13f7c05da6346b45962fbd66c33a, type: 2}
+  - {fileID: 11400000, guid: de7cfbe6428d3df419d0e0f6015e106c, type: 2}
+  - {fileID: 11400000, guid: fa373f610062c824a8c316cfa48fd7d3, type: 2}
+  - {fileID: 11400000, guid: 82a30ae57d48d1b4eb0d50dbb56becc5, type: 2}
+  - {fileID: 11400000, guid: 2e3e83a857f7c904cb7d32ed3a49360e, type: 2}
+  - {fileID: 11400000, guid: 3abb803262144e146ba8bc01c244447f, type: 2}
+  - {fileID: 11400000, guid: 7f2820fae16856446b6643eddffea875, type: 2}
+  - {fileID: 11400000, guid: a2a44353470a36a4f913d03f801caeb5, type: 2}
+  - {fileID: 11400000, guid: d881619d43ed7864798154cf0eb7eb36, type: 2}
+  - {fileID: 11400000, guid: 833d915d99a849a4fae78d0692f60230, type: 2}
+  - {fileID: 11400000, guid: 2ba7f4a41976d0940bf13cee0627e367, type: 2}
+  - {fileID: 11400000, guid: 039821c325fd07b4abff0801616e0528, type: 2}
+  - {fileID: 11400000, guid: 8dc5c8bffef054d4ebea955c0c811439, type: 2}
+  bombItems:
+  - {fileID: 11400000, guid: 26761f109bc226641973aa6ec90deffb, type: 2}
+  fastItems:
+  - {fileID: 11400000, guid: c5790fa1c801405468a74202d65aca23, type: 2}
+  - {fileID: 11400000, guid: 7032860442ac40d4e867480ab5612b67, type: 2}
+  - {fileID: 11400000, guid: de7cfbe6428d3df419d0e0f6015e106c, type: 2}
+  - {fileID: 11400000, guid: 82a30ae57d48d1b4eb0d50dbb56becc5, type: 2}
+  - {fileID: 11400000, guid: 3abb803262144e146ba8bc01c244447f, type: 2}
+  - {fileID: 11400000, guid: a2a44353470a36a4f913d03f801caeb5, type: 2}
+  - {fileID: 11400000, guid: 833d915d99a849a4fae78d0692f60230, type: 2}
+  - {fileID: 11400000, guid: 039821c325fd07b4abff0801616e0528, type: 2}
